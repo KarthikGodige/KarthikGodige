@@ -146,16 +146,22 @@ identity:
 <th>Focus / Status</th>
 </tr>
 <tr>
-<td align="center"><code>2026</code></td>
+<td align="center"><code>2025-28</code></td>
 <td>🎓 <b>Bachelor of Technology</b></td>
 <td>Vardhaman College of Engineering</td>
 <td align="center"><code>Computer Science(Data Science)🟢</code></td>
 </tr>
 <tr>
-<td align="center"><code>2024</code></td>
-<td>⭐ <b>Higher Secondary / Pre-University</b></td>
-<td>Your School Name</td>
-<td align="center"><code>Science & Mathematics 🎓</code></td>
+<td align="center"><code>2022-25</code></td>
+<td>⭐ <b>Diploma</b></td>
+<td>Govt Polytechnic</td>
+<td align="center"><code>Computer Science & Engg</code></td>
+</tr>
+<tr>
+<td align="center"><code>2022</code></td>
+<td>⭐ <b>SSC</b></td>
+<td>MJPTBCWREIS</td>
+<td align="center"><code>Secondary Education</code></td>
 </tr>
 </table>
 
