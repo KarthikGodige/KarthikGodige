@@ -147,9 +147,9 @@ identity:
 </tr>
 <tr>
 <td align="center"><code>2026</code></td>
-<td>🎓 <b>Bachelor of Technology / Engineering</b></td>
-<td>Your College Name</td>
-<td align="center"><code>Computer Science & Design / IT 🟢</code></td>
+<td>🎓 <b>Bachelor of Technology</b></td>
+<td>Vardhaman College of Engineering</td>
+<td align="center"><code>Computer Science(Data Science)🟢</code></td>
 </tr>
 <tr>
 <td align="center"><code>2024</code></td>
